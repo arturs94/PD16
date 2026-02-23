@@ -1,2 +1,1 @@
-print("Sveiks, Git!")
-print("Izmaiņas masterā")
+print("Master last versija")
